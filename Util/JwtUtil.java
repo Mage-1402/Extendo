@@ -1,4 +1,4 @@
-package com.example.Student;
+package com.example.Student.Util;
 
 import java.security.Key;
 import java.util.Date;
@@ -39,7 +39,7 @@ public class JwtUtil {
 		return Jwts.parserBuilder().setSigningKey(getSigningKey()).build().parseClaimsJws(token).getBody().getSubject();
 	}
 
-	boolean isTokenExpired(String token) {
+	public boolean isTokenExpired(String token) {
 		return Jwts.parserBuilder().setSigningKey(getSigningKey()).build()
 		         .parseClaimsJws(token).getBody().getExpiration().before(new Date());
 

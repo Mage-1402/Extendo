@@ -1,10 +1,14 @@
 
-package com.example.Student;
+package com.example.Student.Service;
 import java.util.Optional;
 import java.util.stream.Collectors;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+
+import com.example.Student.DTO.QualificationDTO;
+import com.example.Student.Entity.Qualification;
+import com.example.Student.Repository.QualificationRepository;
 
 import java.util.List;
 

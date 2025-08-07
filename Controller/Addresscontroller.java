@@ -1,8 +1,11 @@
-package com.example.Student;
+package com.example.Student.Controller;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.*;
 import org.springframework.web.bind.annotation.*;
+
+import com.example.Student.DTO.AddressDTO;
+import com.example.Student.Service.AddressService;
 
 import java.util.*;
 

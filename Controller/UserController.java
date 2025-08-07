@@ -1,4 +1,4 @@
-package com.example.Student;
+package com.example.Student.Controller;
 
 import java.util.List;
 
@@ -15,6 +15,10 @@ import org.springframework.web.bind.annotation.RequestHeader;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import com.example.Student.DTO.UserDTO;
+import com.example.Student.Entity.User;
+import com.example.Student.Service.UserService;
+import com.example.Student.Util.JwtUtil;
 import com.example.Student.response.ResponseGenerator;
 
 import jakarta.validation.Valid;

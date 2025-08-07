@@ -1,9 +1,13 @@
-package com.example.Student;
+package com.example.Student.Controller;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+
+import com.example.Student.DTO.Studentdto;
+import com.example.Student.Entity.Student;
+import com.example.Student.Service.StudentService;
 
 import java.util.List;
 

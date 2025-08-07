@@ -1,4 +1,4 @@
-package com.example.Student;
+package com.example.Student.Controller;
 
 import java.util.List;
 
@@ -9,6 +9,9 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RestController;
+
+import com.example.Student.DTO.QualificationDTO;
+import com.example.Student.Service.QualificationService;
 
 
 @RestController
